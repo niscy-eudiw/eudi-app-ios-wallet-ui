@@ -9382,6 +9382,21 @@ import Cuckoo
 
 
 
+// MARK: - Mocks generated from file: '../Modules/logic-business/Sources/Extension/Array+Localized.swift'
+
+import Cuckoo
+import Foundation
+@testable import logic_core
+@testable import logic_business
+@testable import logic_analytics
+@testable import logic_ui
+@testable import logic_api
+@testable import logic_authentication
+@testable import feature_common
+@testable import feature_dashboard
+
+
+
 // MARK: - Mocks generated from file: '../Modules/logic-business/Sources/Extension/Bundle+Extensions.swift'
 
 import Cuckoo
@@ -15411,6 +15426,7 @@ import Cuckoo
 
 import Cuckoo
 import SwiftUI
+import MdocDataModel18013
 import logic_resources
 @testable import logic_core
 @testable import logic_business
